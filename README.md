@@ -1,12 +1,10 @@
 # ONE APP — Official Website
 
-### Cultural Discovery Platform | Vienna, Austria
-
-[![ONE APP Website Preview](./preview.webp)](YOUR_WEBSITE_URL)
+<img width="1919" height="908" alt="Captura de tela 2027-01-01 163543" src="https://github.com/user-attachments/assets/4c1ad027-0405-4339-9d0a-004a7e25aacf" />
 
 ## Live Website
 
-[![Visit Website](https://img.shields.io/badge/Visit-Official_Website-000000?style=for-the-badge&logo=vercel&logoColor=white)](YOUR_WEBSITE_URL)
+[![Visit Website](https://img.shields.io/badge/Visit-Official_Website-000000?style=for-the-badge&logo=vercel&logoColor=white)]((https://one-app.at/))
 
 ## Project Overview
 
