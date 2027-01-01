@@ -4,7 +4,7 @@
 
 ## Live Website
 
-[![Visit Website](https://img.shields.io/badge/Visit-Official_Website-000000?style=for-the-badge&logo=vercel&logoColor=white)]((https://one-app.at/))
+https://one-app.at/
 
 ## Project Overview
 
